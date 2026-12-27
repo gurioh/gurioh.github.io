@@ -25,6 +25,18 @@ const featuredPosts = sortedPosts.filter(({ data }) => data.featured);
 const recentPosts = sortedPosts.filter(({ data }) => !data.featured);
 const homePath = getRelativeLocaleUrl(locale, "");
 const topTags = getUniqueTags(posts).slice(0, 8);
+
+const heroIntro =
+  "풀필먼트 출고 시스템을 만드는 백엔드 개발자 오훈입니다. 대용량 트래픽, 분산 메시징, 출고 도메인 설계 기록을 남깁니다.";
+// 아직 글이 없는 주제라 태그 페이지로 보내지 않고 정적 칩으로만 보여 준다.
+const heroTopics = [
+  "Fulfillment",
+  "Kafka",
+  "Spring Boot",
+  "Cloud / K8s",
+  "Architecture",
+];
+const rssHref = `${import.meta.env.BASE_URL.replace(/\/?$/, "/")}rss.xml`;
 ---
 
 <Layout>
@@ -35,25 +47,46 @@ const topTags = getUniqueTags(posts).slice(0, 8);
     data-home-path={homePath}
     class="app-layout my-1"
   >
-    <section id="hero" class="pt-10 pb-8 sm:pt-14">
-      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">
+    <section id="hero" class="pt-12 pb-8 sm:pt-16 sm:pb-10">
+      <p
+        class="text-foreground/70 font-code flex items-center gap-2 text-sm font-medium tracking-wide"
+      >
+        <span class="bg-accent h-3.5 w-1 rounded-full" aria-hidden="true"
+        ></span>
+        Backend Engineer · Fulfillment
+      </p>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
         {site.title}
       </h1>
-      <p class="text-muted-foreground mt-3 text-base sm:text-lg">
-        {site.description}
+      <p class="text-foreground/75 mt-4 text-base leading-relaxed sm:text-lg">
+        {heroIntro}
       </p>
+      <ul class="mt-6 flex flex-wrap gap-2" aria-label="관심 주제">
+        {
+          heroTopics.map(topic => (
+            <li class="border-border bg-surface text-foreground/80 inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm font-medium">
+              <span
+                class="bg-accent size-1.5 rounded-full"
+                aria-hidden="true"
+              />
+              {topic}
+            </li>
+          ))
+        }
+      </ul>
       {
         socials.length > 0 && (
-          <div class="mt-4 flex items-center gap-2">
+          <div class="border-border mt-7 flex items-center gap-1 border-t pt-4">
             <Socials />
             <a
               target="_blank"
-              href={`${import.meta.env.BASE_URL.replace(/\/?$/, "/")}rss.xml`}
-              class="hover:text-accent text-muted-foreground"
-              aria-label="RSS Feed"
-              title="RSS Feed"
+              rel="noopener noreferrer"
+              href={rssHref}
+              class="text-muted-foreground hover:bg-muted hover:text-accent rounded-full p-2 transition-colors"
+              aria-label="RSS 피드"
+              title="RSS 피드"
             >
-              <IconRss width={22} height={22} />
+              <IconRss width={20} height={20} />
             </a>
           </div>
         )
@@ -110,9 +143,14 @@ const topTags = getUniqueTags(posts).slice(0, 8);
 
     {
       sortedPosts.length === 0 && (
-        <p class="text-muted-foreground py-16 text-center">
-          아직 올라온 글이 없어요.
-        </p>
+        <section class="pt-4">
+          <div class="border-border bg-surface flex flex-col items-center gap-1.5 rounded-2xl border px-6 py-14 text-center">
+            <p class="text-foreground text-[15px] font-medium">
+              아직 올라온 글이 없어요.
+            </p>
+            <p class="text-foreground/65 text-sm">첫 글을 준비하고 있어요.</p>
+          </div>
+        </section>
       )
     }
 
