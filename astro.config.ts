@@ -76,6 +76,27 @@ export default defineConfig({
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"],
     },
+    // Satori로 OG 이미지를 그릴 때 한글 글리프가 없으면 □(tofu)로 깨지므로
+    // 한글을 담은 Pretendard(정적 OTF, SIL OFL 1.1)를 함께 넘긴다.
+    {
+      name: "Pretendard",
+      cssVariable: "--font-pretendard-og",
+      provider: fontProviders.local(),
+      options: {
+        variants: [
+          {
+            src: ["./src/assets/fonts/Pretendard-Regular.otf"],
+            weight: 400,
+            style: "normal",
+          },
+          {
+            src: ["./src/assets/fonts/Pretendard-Bold.otf"],
+            weight: 700,
+            style: "normal",
+          },
+        ],
+      },
+    },
   ],
   env: {
     schema: {

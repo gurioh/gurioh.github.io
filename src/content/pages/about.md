@@ -1,37 +1,34 @@
 ---
-title: "About"
-description: "A bit about me and this blog."
+title: "소개"
+description: "Hoon's Dev Log를 쓰는 백엔드 개발자 오훈입니다."
 ---
 
-AstroPaper is a minimal, accessible and SEO-friendly blog theme built with [Astro](https://astro.build/) and [Tailwind CSS](https://tailwindcss.com/).
+Hoon's Dev Log를 쓰는 오훈입니다. 컬리에서 풀필먼트 출고 시스템을 만드는 백엔드 개발자로 일하고 있습니다.
 
-![Astro Paper](@/assets/images/astropaper-og.jpg)
+## 하는 일
 
-AstroPaper provides a solid foundation for blogs, or even portfolios\_ with full markdown support, built-in dark mode, and a clean layout that works out-of-the-box.
+풀필먼트 출고 시스템의 백엔드를 만듭니다. 주문한 상품이 물류센터에서 실제로 출고되어 나가기까지 걸리는 과정을 시스템으로 받쳐 주는 일을 합니다.
 
-The blog posts in this theme also serve as guides, docs or example articles\_ making AstroPaper a flexible starting point for your next content-driven site.
+## 주로 쓰는 것
 
-## Features
+- **Language**: Java, Kotlin, Python
+- **Backend**: Spring Boot, JPA, Gradle, gRPC
+- **Messaging**: Kafka
+- **Database**: MySQL, PostgreSQL, Redis, Oracle, BigQuery
+- **Cloud / Infra**: AWS, GCP, Docker, Kubernetes
+- **Monitoring**: Datadog
 
-AstroPaper comes with a set of useful features that make content publishing easy and effective:
+## 거쳐 온 곳
 
-- SEO-friendly
-- Fast performance
-- Light & dark mode
-- Highly customizable
-- Organizable blog posts
-- Responsive & accessible
-- Static search with [PageFind](https://pagefind.app/)
-- Automatic social image generation
+| 기간              | 회사               |
+| ----------------- | ------------------ |
+| 2025.10 ~         | 컬리               |
+| 2022.04 ~ 2025.10 | 카카오엔터프라이즈 |
+| 2019.10 ~ 2022.04 | 오픈소스컨설팅     |
+| 2016.12 ~ 2019.10 | BISTel             |
 
-and so much more.
+## 이 블로그에 대해
 
-## Show your support
+일하면서 알게 된 것, 다시 찾아볼 만한 것을 적어 둡니다. 어떤 문제를 어떻게 풀었는지, 같은 상황에서 다시 쓸 수 있는 방법은 무엇인지 중심으로 씁니다.
 
-If you like [AstroPaper](https://github.com/satnaing/astro-paper), consider giving it a star ⭐️.
-
-Found a bug 🐛 or have an improvement ✨ in mind? Feel free to open an [issue](https://github.com/satnaing/astro-paper/issues), submit a [pull request](https://github.com/satnaing/astro-paper/pulls) or start a [discussion](https://github.com/satnaing/astro-paper/discussions).
-
-If you find this theme helpful, you can also [sponsor me on GitHub](https://github.com/sponsors/satnaing) or [buy me a coffee](https://buymeacoffee.com/satnaing) to show your support — every penny counts.
-
-Kyay zuu! 🙏🏼
+글에서 잘못된 부분이 있거나 연락이 필요하면 [GitHub](https://github.com/gurioh)나 [LinkedIn](https://www.linkedin.com/in/hoon-oh-933b0a120/)으로 주세요.
