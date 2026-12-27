@@ -7,7 +7,8 @@ export default defineAstroPaperConfig({
     description: "풀필먼트 출고 시스템을 만드는 백엔드 개발자의 기술 블로그",
     author: "Hoon Oh",
     profile: "https://github.com/gurioh",
-    ogImage: "default-og.jpg",
+    // public/에 정적 파일을 두지 않고 빌드 시 생성되는 /og.png를 OG 이미지로 쓴다.
+    ogImage: "og.png",
     lang: "ko",
     timezone: "Asia/Seoul",
     dir: "ltr",
